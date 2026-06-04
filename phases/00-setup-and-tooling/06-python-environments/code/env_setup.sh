@@ -3,7 +3,7 @@ set -euo pipefail
 
 PYTHON_MIN_MAJOR=3
 PYTHON_MIN_MINOR=11
-VENV_DIR=".venv"
+VENV_DIR="$HOME/venvs/ai-course-root"
 CORE_PACKAGES="numpy matplotlib jupyter scikit-learn pandas"
 
 RED='\033[0;31m'
